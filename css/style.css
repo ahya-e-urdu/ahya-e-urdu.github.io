@@ -737,3 +737,43 @@ html[lang="en"] .principle-list li {
 html[lang="en"] .contact-card {
     text-align: left;
 }
+
+
+/* ENGLISH LANGUAGE PRESENTATION */
+
+html[lang="en"] body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+    direction: ltr;
+}
+
+html[lang="en"] .hero,
+html[lang="en"] .page-banner,
+html[lang="en"] .contact-closing {
+    direction: ltr;
+}
+
+html[lang="en"] .hero h2 {
+    line-height: 1.3;
+}
+
+html[lang="en"] .section-heading {
+    line-height: 1.4;
+}
+
+html[lang="en"] .brand {
+    direction: ltr;
+}
+
+html[lang="en"] .nav-inner {
+    direction: ltr;
+}
+
+html[lang="en"] .intro-panel {
+    border-right: none;
+    border-left: 4px solid var(--gold);
+}
+
+html[lang="en"] .card-link {
+    direction: ltr;
+}
