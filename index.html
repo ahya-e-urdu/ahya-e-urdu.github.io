@@ -1,1 +1,228 @@
 
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="احیائے اردو — تحفّظِ اردو زبان، تحفّظِ پہچان">
+  <title>احیائے اردو | تحفّظِ اردو زبان، تحفّظِ پہچان</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Noto Nastaliq Urdu', serif;
+      background: #f7f5ed;
+      color: #263b32;
+      line-height: 2.4;
+    }
+
+    header {
+      background: #173d35;
+      color: #fff;
+      padding: 65px 20px 55px;
+      text-align: center;
+      border-bottom: 5px solid #c6a45b;
+    }
+
+    header h1 {
+      font-size: clamp(2.5rem, 7vw, 4rem);
+      font-weight: 600;
+    }
+
+    header p {
+      color: #e4d7b5;
+      font-size: 1.15rem;
+      margin-top: 5px;
+    }
+
+    nav {
+      background: #214c40;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 13px;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      color: #e3c47e;
+    }
+
+    main {
+      max-width: 950px;
+      margin: auto;
+      padding: 35px 20px;
+    }
+
+    section {
+      padding: 30px 0;
+      border-bottom: 1px solid #ded9c9;
+      scroll-margin-top: 65px;
+    }
+
+    h2 {
+      color: #245b49;
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.05rem;
+    }
+
+    .intro {
+      text-align: center;
+      padding: 50px 15px;
+    }
+
+    .intro h2 {
+      font-size: 2rem;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: #fffefa;
+      border: 1px solid #e3ddcc;
+      border-radius: 12px;
+      padding: 22px;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .card h3 {
+      color: #245b49;
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+    }
+
+    footer {
+      background: #173d35;
+      color: #e4d7b5;
+      text-align: center;
+      padding: 25px 15px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        margin: 0 6px;
+        font-size: 0.8rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>احیائے اردو</h1>
+    <p>تحفّظِ اردو زبان، تحفّظِ پہچان</p>
+  </header>
+
+  <nav>
+    <a href="#home">صفحۂ اوّل</a>
+    <a href="#about">تعارف</a>
+    <a href="#lughat">لغتِ نو</a>
+    <a href="#literature">ادبیات</a>
+    <a href="#contact">رابطہ</a>
+  </nav>
+
+  <main>
+
+    <section id="home" class="intro">
+      <h2>زبان، فکر اور شناخت</h2>
+      <p>
+        اردو زبان کی ترویج، علمی اصطلاحات کی تشکیل،
+        اور ادبی و لسانی کاوشوں کا ایک مستقل مرکز۔
+      </p>
+    </section>
+
+    <section id="about">
+      <h2>تعارفِ احیائے اردو</h2>
+      <p>
+        احیائے اردو ایک علمی و لسانی کاوش ہے جس کا مقصد
+        اردو زبان کے ذخیرۂ الفاظ کو وسعت دینا،
+        اس کی علمی استعداد کو اجاگر کرنا، اور
+        اس کے مؤثر استعمال کو فروغ دینا ہے۔
+      </p>
+    </section>
+
+    <section id="lughat">
+      <h2>لغتِ نو</h2>
+      <p>
+        اردو زبان کے موجودہ ذخیرۂ الفاظ کی تحقیق،
+        نئے الفاظ کی تشکیل، اور علمی و فنی اصطلاحات
+        کی تدوین پر مشتمل ایک لسانی منصوبہ۔
+      </p>
+      <div class="cards">
+        <div class="card">
+          <h3>لفظ شناسی</h3>
+          <p>الفاظ کے معانی، ماخذ اور اشتقاق کا مطالعہ۔</p>
+        </div>
+        <div class="card">
+          <h3>اصطلاح سازی</h3>
+          <p>علوم و فنون کے لیے موزوں اردو اصطلاحات کی تشکیل۔</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="literature">
+      <h2>ادبیات</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>شاعری</h3>
+          <p>منتخب اشعار، غزلیں اور نظمیں۔</p>
+        </div>
+        <div class="card">
+          <h3>مضامین</h3>
+          <p>علمی، فکری اور ادبی تحریریں۔</p>
+        </div>
+        <div class="card">
+          <h3>لسانیات</h3>
+          <p>اردو، فارسی اور دیگر زبانوں کے لسانی مباحث۔</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>رابطہ</h2>
+      <p>
+        علمی آرا، تجاویز اور اصلاحی تبصروں کا خیرمقدم ہے۔
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>احیائے اردو © 2026</p>
+    <p>تحفّظِ اردو زبان، تحفّظِ پہچان</p>
+  </footer>
+
+</body>
+</html>
+
