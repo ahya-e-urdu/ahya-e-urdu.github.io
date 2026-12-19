@@ -774,6 +774,13 @@ html[lang="en"] .intro-panel {
     border-left: 4px solid var(--gold);
 }
 
+.brand-logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
 html[lang="en"] .card-link {
     direction: ltr;
 }
